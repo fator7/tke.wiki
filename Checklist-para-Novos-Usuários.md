@@ -1,0 +1,8 @@
+- [ ] Usuário da VPN/Rede
+- [ ] Usuário dentro do AIT (produção e dev)
+- [ ] Usuário do AIT deve ser do tipo 'analista' (pode receber SDTs)
+- [ ] Usuário possui acesso full aos compartilhamentos de \\stweb e \\stwebdv
+- [ ] Usuário do StarWeb
+- [ ] Usuário no GIS
+- [ ] Usuário do GIS consegue executar programas em teste
+- [ ] Usuário do GIS consegue executar programas em produção
