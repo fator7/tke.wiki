@@ -11,7 +11,7 @@ debug("Passei por aqui").
 debug("vacao = " + vacao).
 ```
 
-#### Utilize a função `outputDebug` em conjunto com `isDebug` para imprimir as mensagens armazenadas
+#### Utilize a função `output-debug` em conjunto com `is-debug` para imprimir as mensagens armazenadas
 
 Você pode utilizar da forma que achar melhor. Particularmente eu gosto de definir um elemento `<pre>` com cor destacada para exigir. A vantagem é que se o elemento não estiver conteúdo, ele não é renderizado. :smile_cat: 
 
@@ -23,8 +23,8 @@ Em algum ponto do HTML:
 E em um JavaScript *no final* da execução do seu programa.
 ```
 $(document).ready(function() {
-  if (` string(isDebug(), "true/false") `) {
-    $("#debug").html("` outputDebug() `");
+  if (` string(is-debug(), "true/false") `) {
+    $("#debug").html("` output-debug() `");
   }
 }
 ```
