@@ -1,0 +1,34 @@
+Esta suíte de debug contém algumas funções bem simples que irão padronizar e auxiliar o debug de seus programas no AIT. Além de poder armazenar mensagens ao longo da execução do programa, a suíte também realiza a contabilização do tempo de execução *automagicamente* para nós. :+1:
+
+#### Inclua a suíte em seu programa
+`{include_utils.i debug}`
+
+#### Utilize a função `debug` para armazenar mensagens
+
+```
+debug("Teste").
+debug("Passei por aqui").
+debug("vacao = " + vacao).
+```
+
+#### Utilize a função `outputDebug` em conjunto com `isDebug` para imprimir as mensagens armazenadas
+
+Você pode utilizar da forma que achar melhor. Particularmente eu gosto de definir um elemento `<pre>` com cor destacada para exigir. A vantagem é que se o elemento não estiver conteúdo, ele não é renderizado. :smile_cat: 
+
+Em algum ponto do HTML:
+```
+<pre id="debug" style="background-color: #FFC7C7;"></pre>
+```
+
+E em um JavaScript *no final* da execução do seu programa.
+```
+$(document).ready(function() {
+  if (` string(isDebug(), "true/false") `) {
+    $("#debug").html("` outputDebug() `");
+  }
+}
+```
+
+#### Exemplo de Uso
+
+![Suíte de Debug](http://s12.postimg.org/5vl4ykh0d/suite_debug.png)
