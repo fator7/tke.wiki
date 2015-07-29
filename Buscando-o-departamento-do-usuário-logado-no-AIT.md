@@ -7,7 +7,7 @@ for first ait-usuario where ait-usuario.usr-login = vsis-usuario no-lock,
 end.
 ```
 
-**Pode ser feito como está acima, mas está forma era utilizada antes de existir o campo ait-usuario.usr-matr**
+**Pode ser feito como está acima, mas esta forma era utilizada antes de existir o campo ait-usuario.usr-matr**
 
 **Atualmente não precisa do net-usr**
 ```
