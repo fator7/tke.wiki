@@ -13,7 +13,7 @@ debug("vacao = " + vacao).
 
 #### Utilize a função `output-debug` em conjunto com `is-debug` para imprimir as mensagens armazenadas
 
-Você pode utilizar da forma que achar melhor. Particularmente eu gosto de definir um elemento `<pre>` com cor destacada para exigir. A vantagem é que se o elemento não estiver conteúdo, ele não é renderizado. :smile_cat: 
+Você pode utilizar da forma que achar melhor. Particularmente eu gosto de definir um elemento `<pre>` com cor destacada para exibir. A vantagem é que se o elemento não estiver conteúdo, ele não é renderizado. :smile_cat: 
 
 Em algum ponto do HTML:
 ```
