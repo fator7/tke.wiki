@@ -6,7 +6,7 @@ for first ait-usuario where ait-usuario.usr-login = vsis-usuario no-lock,
 end.
 ```
 
-A forma antiga, antes de existir o campo `campo ait-usuario.usr-matr`:
+A forma antiga, antes de existir o campo `ait-usuario.usr-matr`:
 
 ```
 for first ait-usuario where ait-usuario.usr-login = vsis-usuario no-lock,
