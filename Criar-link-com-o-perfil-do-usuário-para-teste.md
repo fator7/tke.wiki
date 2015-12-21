@@ -38,12 +38,12 @@ for each ait-usuario no-lock where can-do(vlista-usr,ait-usuario.usr-login):
    create tt-url.
    assign tt-url.ambiente = "Prod"
           tt-url.usr-login = ait-usuario.usr-login
-          tt-url.url = substitute("http://stweb.thyssenkruppelevadores.com.br/scripts/gisprod.pl/ait/ait_login2.html?windowscheckaddress=internal%7Cwindowscurrentuser=true%7Cusername=&1%7Cdomain=SUR%7Cobjectguid=&2%7Cflagseguir=true", ait-usuario.usr-login, ait-usuario.nus-objectguid).
+          tt-url.url = substitute("http://stweb.thyssenkruppelevadores.com.br/scripts/gisprod.pl/ait/ait_login2.html?windowscheckaddress=internal&&windowscurrentuser=true&&username=&1&&domain=SUR&&objectguid=&2&&flagseguir=true", ait-usuario.usr-login, ait-usuario.nus-objectguid).
 
    create tt-url.
    assign tt-url.ambiente = "Dev"
           tt-url.usr-login = ait-usuario.usr-login
-          tt-url.url = substitute("http://stwebdv.thyssenkruppelevadores.com.br/scripts/gisdesenv.pl/ait/ait_login2.html?windowscheckaddress=internal%7Cwindowscurrentuser=true%7Cusername=&1%7Cdomain=SUR%7Cobjectguid=&2%7Cflagseguir=true", ait-usuario.usr-login, ait-usuario.nus-objectguid).
+          tt-url.url = substitute("http://stwebdv.thyssenkruppelevadores.com.br/scripts/gisdesenv.pl/ait/ait_login2.html?windowscheckaddress=internal&&windowscurrentuser=true&&username=&1&&domain=SUR&&objectguid=&2&&flagseguir=true", ait-usuario.usr-login, ait-usuario.nus-objectguid).
 
 end.
 
@@ -55,7 +55,7 @@ for each tt-url break by tt-url.ambiente:
 
    put unformatted 
        tt-url.usr-login + ": " format "x(15)"
-       replace(tt-url.url,"|","&") skip.
+       tt-url.url skip.
 
    if last-of(tt-url.ambiente) then put skip(1).
 end.
