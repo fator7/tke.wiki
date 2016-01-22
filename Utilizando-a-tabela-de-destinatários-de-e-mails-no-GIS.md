@@ -1,4 +1,4 @@
-Seguidamente, os usuários do GIS pedem para adicionarmos ou retirarmos e-mails de destinatários das listas de envio.
+## Seguidamente, os usuários do GIS pedem para adicionarmos ou retirarmos e-mails de destinatários das listas de envio.
 Muitas vezes os endereços de e-mails estão fixos no programa.
 
 Podemos fazer com que o programa leia a tabela tab-destino (_cadastrada no menu 12ED do GIS_):
