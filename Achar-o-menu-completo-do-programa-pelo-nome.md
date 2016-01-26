@@ -1,8 +1,8 @@
-# def var vprograma as char  format "x(20)"    no-undo.
-# def var vcaminho  as char  format "x(100)"   no-undo.
-# def var vparam    as char  no-undo.
-# def var vcont     as int   no-undo.
-# def var vmenu     as char  no-undo.
+### def var vprograma as char  format "x(20)"    no-undo.
+### def var vcaminho  as char  format "x(100)"   no-undo.
+### def var vparam    as char  no-undo.
+### def var vcont     as int   no-undo.
+### def var vmenu     as char  no-undo.
 
 /***** Exemplo programas que usam banco GUS *****
 assign 
