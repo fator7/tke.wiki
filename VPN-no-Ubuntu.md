@@ -6,12 +6,12 @@ Depois é só abrir o gerenciador de conexões de rede e configurar conforme aba
 
 |Propriedade|Valor|
 |------------------|-------------|
-|Name|VPN TKE|
-|Gateway|webvpn.thyssenkruppelevadores.com.br|
-|User name| sur\seu.usuario|
-|User password| sua senha (marque como SAVED)|
-|Group name| REMOTO|
-|Group password| tk3u9n$# (marque como SAVED)|
+|Name|`VPN TKE`|
+|Gateway|`webvpn.thyssenkruppelevadores.com.br`|
+|User name|`sur\seu.usuario`|
+|User password|`sua senha` (marque como SAVED)|
+|Group name|`REMOTO`|
+|Group password|`tk3u9n$#` (marque como SAVED)|
 
 Prontinho! É só isso! :)
 
