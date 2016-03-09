@@ -1,3 +1,5 @@
+Não execute isto em produção. :P
+
 ```
 def new shared var vkey       as char no-undo format "x(50)" label "Key".
 def new shared var vinterface as char no-undo format "x(15)" label "Interface" init "OportunidadeCarreira".
