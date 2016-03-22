@@ -1,0 +1,1 @@
+Para descobrir quando foi o ultimo Login do usuário, basta acessar o menu manutenção de usuários(`Administração do Sistema` > `Manutenção de usuários`) e verificar a coluna com a data :)
