@@ -27,7 +27,7 @@ fator16
 fator71
 </td>
 <td>
-?
+tkefat71
 </td>
 </tr>
 <tr>
@@ -35,7 +35,7 @@ fator71
 fator72
 </td>
 <td>
-?
+tkefat72
 </td>
 </tr>
 </table>
