@@ -21,6 +21,12 @@ excel-import(vp,varquivo).
 Envia o nome da planilha e o caminho completo com nome do arquivo <br>
 ex: `'vp = plan1' 'varquivo = c:\temp\arquivo.txt' `
 
+### excel-end
+```abl
+excel-end(no).
+```
+Finaliza o processo do excel, parâmetro logico indica se o arquivo deve ser exibido.
+
 ### cell-valarray
 ```abl
 cell-valarray(vp,"A1:K1","C",vcabec).
