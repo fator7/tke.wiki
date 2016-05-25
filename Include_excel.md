@@ -18,7 +18,8 @@ Inicia arquivo excel com uma planilha e guarda o PID(num processo na memória)
 ```abl
 excel-import(vp,varquivo).
 ```
-Envia o nome da planilha e o caminho completo com nome do arquivo ex: `'vp = plan1' 'varquivo = c:\temp\arquivo.txt' `
+Envia o nome da planilha e o caminho completo com nome do arquivo <br>
+ex: `'vp = plan1' 'varquivo = c:\temp\arquivo.txt' `
 
 ### cell-valarray
 ```abl
