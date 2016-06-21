@@ -16,3 +16,6 @@ Depois é só abrir o gerenciador de conexões de rede e configurar conforme aba
 Prontinho! É só isso! :)
 
 Para conectar utilize o menu de status da tua interface gráfica.
+
+
+http://www.socsci.uci.edu/~jstern/uci_vpn_ubuntu/ubuntu-openconnect-uci-instructions.html
