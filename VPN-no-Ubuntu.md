@@ -1,21 +1,15 @@
-Instale o suporte a VPNs Cisco:
+1. Instale o suporte a VPNs Cisco instalando o pacote open-source **OpenConnect**:
 
-   sudo apt-get install network-manager-vpnc
+        sudo apt-get install openconnect network-manager-openconnect network-manager-openconnect-gnome openvpn
 
-Depois é só abrir o gerenciador de conexões de rede e configurar conforme abaixo:
+2. Abra o gerenciador de conexões de rede e configurar conforme abaixo:
 
-|Propriedade|Valor|
-|------------------|-------------|
-|Name|`VPN TKE`|
-|Gateway|`webvpn.thyssenkruppelevadores.com.br`|
-|User name|`sur\seu.usuario`|
-|User password|`sua senha` (marque como SAVED)|
-|Group name|`REMOTO`|
-|Group password|`tk3u9n$#` (marque como SAVED)|
+    |Propriedade|Valor|
+    |------------------|-------------|
+    |Name|`VPN TKE`|
+    |Gateway|`webvpn.thyssenkruppelevadores.com.br`|
+    
+
+3. Conecte através  do menu de status da tua interface gráfica. Será necessário informar seu nome de usuário e senha da VPN, que podem ser salvos para as próximas conexões.
 
 Prontinho! É só isso! :)
-
-Para conectar utilize o menu de status da tua interface gráfica.
-
-
-http://www.socsci.uci.edu/~jstern/uci_vpn_ubuntu/ubuntu-openconnect-uci-instructions.html
