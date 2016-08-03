@@ -22,3 +22,6 @@ O campo tde-origem tem os seguintes valores possíveis:
 * **P** - Não sei
 * **I** - Não sei
 * **S** - Não sei
+
+
+_Adendo_ -> tab-destino.tde-email tem formatação "x(40)" o que da a impressão ser apenas para um e-mail, mas na verdade, é concatenado na string e o Progress permite. ex: email1 ; email2 ; email3
