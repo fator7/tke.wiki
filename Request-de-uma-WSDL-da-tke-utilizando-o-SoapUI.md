@@ -1,10 +1,10 @@
-1) Ir em: File\New SOAP Project
+*  Ir em: File\New SOAP Project
 
    Nomear o Projeto
 
    Informar o caminho do WSDL
 
-2) Ir em Request Properties
+*  Ir em Request Properties
 
    WSS-Password Type: Password Text
 
@@ -14,4 +14,4 @@
 
    Password (prod): WSAIT1212
 
-3) Selecionar a pasta do projeto e fazer o request.
+*  Selecionar a pasta do projeto e fazer o request.
