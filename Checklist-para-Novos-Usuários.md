@@ -7,3 +7,4 @@
 - [ ] Usuário no GIS
 - [ ] Usuário do GIS consegue executar programas em teste
 - [ ] Usuário do GIS consegue executar programas em produção
+- [ ] Usuário do JIRA da tkE com acesso aos projetos pertinentes
