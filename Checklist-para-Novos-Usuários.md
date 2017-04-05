@@ -1,7 +1,8 @@
 - [ ] Usuário da VPN/Rede
+- [ ] Liberação do mac address nas redes `projetos` e `visitors`
 - [ ] Usuário dentro do AIT (produção e dev)
 - [ ] Usuário do AIT deve ser do tipo 'analista' (pode receber SDTs)
-- [ ] Usuário possui acesso full aos compartilhamentos de \\\\stweb e \\\\stwebdv
+- [ ] Usuário possui acesso full aos compartilhamentos de `\\srvwpr05` e `\\srvwebdv02`
 - [ ] Usuário do StarWeb
 - [ ] Usuário no GIS
 - [ ] Usuário do GIS consegue executar programas em teste
