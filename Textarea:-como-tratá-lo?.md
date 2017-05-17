@@ -15,7 +15,7 @@ Antes do `submit` do `form`, avalie o ponto mais adequado para inserir este cód
     $("#parecer").val(EncodeURL('urlenc', $("#parecer").val()));
     $("#parecer").val(encodeURIComponent($("#parecer").val()));
 
-> Não me pergunte o que isto está fazendo que eu não sei! Só sei que é assim! 😆
+> Não me pergunte o que isto está fazendo que eu não sei! Só sei que é assim! 😆 (Chicó)
 
 # 2. Como salvar o conteúdo recebido do `textarea` utilizando um `get-value` 
 
