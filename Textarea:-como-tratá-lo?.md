@@ -12,8 +12,10 @@ Em função de um bug interno do StarWeb Framework, os campos de formulário do 
 
 Antes do `submit` do `form`, avalie o ponto mais adequado para inserir este código. Ele irá fazer uma codificação gambiarrenta. Supondo que o `textarea` em questão tenha o `id="parecer"`, o código que deve executar *antes* do `submit` (e possivelmente *depois* das validações) é:
 
-    $("#parecer").val(EncodeURL('urlenc', $("#parecer").val()));
-    $("#parecer").val(encodeURIComponent($("#parecer").val()));
+    var value = $("#parecer").val();
+    value = EncodeURL('urlenc', value);
+    value = encodeURIComponent(value);
+    $("#parecer").val(value);
 
 > Não me pergunte o que isto está fazendo que eu não sei! Só sei que é assim! 😆 (Chicó)
 
