@@ -1,7 +1,7 @@
 |Usuário|Senha|
 |------------------|-------------|
 |gborow|fattke7|
-|emartins|fator16|
-|fator71| ? |
-|fator72|tfator72|
-|rkrigger|lewyibwern|
+|emartins|tkfator1|
+|fator71|tkfator1|
+|fator72|tkfator1|
+|rkrigger|tkfator1|
